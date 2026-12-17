@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.viewer-shell",
-  "displayName": "Deucarian Viewer Shell",
+  "displayName": "KernKit Viewer Shell",
   "samplePolicy": "tool",
   "operationalPackage": false,
   "ownedCapabilities": [
