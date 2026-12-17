@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.viewer-shell",
   "version": "0.1.1",
-  "displayName": "Deucarian Viewer Shell",
+  "displayName": "KernKit Viewer Shell",
   "description": "Reusable reference viewer shell with shared status, diagnostics, display settings, responsive chrome, theming, input boundaries, and menu coordination.",
   "unity": "6000.0",
   "author": {
@@ -13,7 +13,7 @@
   },
   "license": "MIT",
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "viewer",
     "shell",
     "status",

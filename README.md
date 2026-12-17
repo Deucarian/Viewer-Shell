@@ -1,7 +1,7 @@
-# Deucarian Viewer Shell
+# KernKit Viewer Shell
 
 `com.deucarian.viewer-shell` is the reusable, consumer-neutral shell used by
-Deucarian 3D viewers. It provides the shared loading and error status, diagnostics menu,
+3D viewers built with KernKits. It provides the shared loading and error status, diagnostics menu,
 display-settings menu, responsive screen layout, theme composition, and input
 guard hooks. Products supply lifecycle state and the shared Viewer Rendering
 controller; they do not rebuild the shell UI.
